@@ -1,2 +1,5 @@
 sha256_fingerprint,distrust_after,root_subject
 2530cc8e98321502bad96f9b1fba1b099e2d299e0f4548bb914f363bc0d4531f,2026-04-15T23:59:59Z,"CN=Izenpe.com,O=IZENPE S.A.,C=ES"
+57de0583efd2b26e0361da99da9df4648def7ee8441c3b728afa9bcde0f9b26a,2026-08-06T07:01:00Z,"CN=Autoridad de Certificacion Firmaprofesional CIF A62634068,C=ES"
+552f7bdcf1a7af9e6ce672017f4f12abf77240c78e761ac203d1d9d20ac89988,2026-09-14T23:59:59Z,"CN=DigiCert Trusted Root G4,OU=www.digicert.com,O=DigiCert Inc,C=US"
+40f6af0346a99aa1cd1d555a4e9cce62c7f9634603ee406615833dc8c8d00367,2026-11-16T23:59:59Z,"CN=emSign Root CA - G1,O=eMudhra Technologies Limited,OU=emSign PKI,C=IN"
