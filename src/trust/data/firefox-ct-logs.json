@@ -1,13 +1,13 @@
 {
  "source": "https://raw.githubusercontent.com/mozilla-firefox/firefox/refs/heads/release/security/ct/CTKnownLogs.h",
- "expiration": "2027-01-12T20:15:47Z",
+ "expiration": "2027-02-09T20:02:43Z",
  "logs": [
   {
    "name": "Google Argon2026h2",
    "log_id": "1219ENGn9XfCx+lf1wC/+YLJM1pl4dCzAXMXwMjFaXc=",
    "state": "Admissible",
    "format": "RFC6962",
-   "timestamp_ms": 1727734767000,
+   "timestamp_ms": 1794591000000,
    "operator": "Google",
    "operator_id": 0,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEKjpni/66DIYrSlGK6Rf+e6F2c/28ZUvDJ79N81+gyimAESAyeNZ++TRgjHWg9TVQnKHTSU0T1TtqDupFnSQTIg=="
@@ -17,7 +17,7 @@
    "log_id": "1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwI=",
    "state": "Admissible",
    "format": "RFC6962",
-   "timestamp_ms": 1766881800000,
+   "timestamp_ms": 1794591000000,
    "operator": "Google",
    "operator_id": 0,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEKHRm0H/zUaFA6Idz5cGvGO3tCPQyfGMgJmVBOPyKAP6mGM1IiNXi4CLomOUyYj0YN74p+eGVApFMsM4h/jzCsA=="
@@ -27,7 +27,7 @@
    "log_id": "2AlVO5RPev/IFhlvlE+Fq7D4/F6HVSYPFdEucrtFSxQ=",
    "state": "Admissible",
    "format": "RFC6962",
-   "timestamp_ms": 1727734767000,
+   "timestamp_ms": 1794591000000,
    "operator": "Google",
    "operator_id": 0,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5Xd4lXEos5XJpcx6TOgyA5Z7/C4duaTbQ6C9aXL5Rbqaw+mW1XDnDX7JlRUninIwZYZDU9wRRBhJmCVopzwFvw=="
@@ -37,7 +37,7 @@
    "log_id": "RMK9DOkUDmSlyUoBkwpaobs1lw4A7hEWiWgqHETXtWY=",
    "state": "Admissible",
    "format": "RFC6962",
-   "timestamp_ms": 1766881800000,
+   "timestamp_ms": 1794591000000,
    "operator": "Google",
    "operator_id": 0,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE/6WcA4VRSljIfTdY48+pFRLLtLrmTb88cGDdl8Gv3E2LduG4jgJ3AK5iNMFGhpbRRLi5B3rPlBaXVywuR5IFDg=="
@@ -577,7 +577,7 @@
    "log_id": "TefD7+U3ZpoMsB44OPqv3PCMmoBWM55wK1iVm9FxiS4=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "Geomys",
    "operator_id": 6,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEoCrY9Jw/QWI36H+7Y8UlXfNOxk2Atg3H3nXSqLKz52sV4RV9ERRq/IjD4uSP/k5xCT+4nHCjAL8kRjGUeslejw=="
@@ -587,7 +587,7 @@
    "log_id": "A18eYQnn44YBqbhkHlfl9aePeIcnUy/PQlPx68mqDzk=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "Geomys",
    "operator_id": 6,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEFvXbrz+N3iRcf4pomNlyVokxas/fGQu1DqxIbZ9M34w9W98lDao2v6qV7mRDDDcoh2kSfyAe6GxLuBMrmRPEMg=="
@@ -597,7 +597,7 @@
    "log_id": "yMaDuhp5vKPNGyZsbZ6MzSf0hFEMerHyV59nUhBYOgM=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "Geomys",
    "operator_id": 6,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEEzFcfnR+P+xG2TA2LWjhkeMcQMTU62r6koepINb7hwcl/hitPLeUzD3vRDpNyvq+9Vrci1FEmctYDWH+iZ2hww=="
@@ -607,7 +607,7 @@
    "log_id": "F23RQr8KrLyBjUUTu9zDCtteWTJiU5KLmtfLdg/247k=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "Geomys",
    "operator_id": 6,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEcGYiRUG5f1qpqGWsFjfXZZT5NqkWVUJdtRSsWyhKOXXryyIIlfsUtKhmqJSPJhkxS9U1hgPQZ5dzXDA5x/5pYA=="
@@ -617,7 +617,7 @@
    "log_id": "dZIIKK86Y1XymO0JfjR1dfm5hDwR4TkfV0QpnxyujO4=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "Geomys",
    "operator_id": 6,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJPGejk3XdRtqgzqM5SJPvN9Y6CpSincXJAFPzR4+/hP6KuWhmeL1GVCnbYJ2hFS94pE8k7feYNGB6tuYkvXw2Q=="
@@ -627,7 +627,7 @@
    "log_id": "j5ct6c9T2eqhZDHY6vWLWGZ8/QysT5c0VLGZaVHvlYc=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "Geomys",
    "operator_id": 6,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE05RdO9dxuePFpoo+c/h8Aj9iOsl3dRzRJarigJiLWXEtm9JV9n0rs9M/fDVSSwGEh2p9PUO8RR1+6Bt77v2iLQ=="
@@ -637,7 +637,7 @@
    "log_id": "y6VZ4BSDyZ+U7N2er0ezmWM1bZ/1wShe6un50SqgTMc=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "Geomys",
    "operator_id": 6,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEB4h5MMLSgZuO0R2uMCvA/5WYIvsiYMcYLviqSqL6RNnpOnXiGlz49iWeo7n0R+v9CUj0Clv2In5EwnHwGK2/Tw=="
@@ -717,7 +717,7 @@
    "log_id": "EgXQJVrBiTyuVBBwPE8Sc/yXAOErWEp/gGrcVVWAwLE=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "IPng Networks",
    "operator_id": 7,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5mgCmJbPo4B+gxJf8U94HykKo0cBsGsqnSu/ycQ61WGS6b/XL2StiN28YF8/8I4GmLQBDUkz1sTOG4syBcKYMw=="
@@ -727,7 +727,7 @@
    "log_id": "ANXCUqZpzf6O0sgXpi5M/O2SyHSR7pccmv3bUoh4hag=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "IPng Networks",
    "operator_id": 7,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAENtjPyH/uZmZuu4RQSJU0p+unP9ZZKv/Z4MLpQhdbiFGgUBIgBr6urLPCIzSFZuM4HhgnnwiI4aS7Wpi0kMEoNw=="
@@ -737,7 +737,7 @@
    "log_id": "6+a9C+qJOkTtPzg+2/4QzZnxhphufXsmsBqEMk57934=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "IPng Networks",
    "operator_id": 7,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQVDEFJcCWS8jtF8M3uMfghI3wMo6VwH2Cpf/9P1x9/sv7aV8WSnrw7pq0EW1njmLo/6FBoCWHLpqoGKmBZKDVg=="
@@ -747,7 +747,7 @@
    "log_id": "ALNWz93lJLRlXUxjZTxSUMQ04goEhRA5uv1kzlyFq2s=",
    "state": "Admissible",
    "format": "Tiled",
-   "timestamp_ms": 1788961500000,
+   "timestamp_ms": 1795096200000,
    "operator": "IPng Networks",
    "operator_id": 7,
    "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEEZvv84G/hcMbLeIokkLkT0JPzRkdV5VvAXpWGYJGwwETCO447iGSZScyW0ROuNbvsotXYjs02ADpW+6OTD0hXg=="
